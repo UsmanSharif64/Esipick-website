@@ -23,7 +23,7 @@ body {
 }
 
 body {
-  background-image: url(./images/back.jpg);
+  background-image: url(./images/blue-red-circuit-board_917856-20379.avif);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -40,8 +40,8 @@ body {
 }
 
 .navbar img {
-  width: 10%;
-  height: 60px;
+  width: 5%;
+  height: 50px;
   margin: .5% 0 0 5%;
 }
 
@@ -57,7 +57,7 @@ body {
   display: flex;
   justify-content: space-around;
   gap: 30px;
-  margin-left: 25%;
+  margin-left: 0%;
   list-style: none;
 }
 
@@ -130,7 +130,7 @@ body {
   }
 
   .navbar img {
-    width: 140px;
+    width: 50px;
     height: auto;
     margin-bottom: 10px;
   }
